@@ -19,7 +19,7 @@ function App() {
       {/* Hero / About Me */}
       <section id="about" className="hero">
         <div className="hero-content">
-          <h1>Hi, I'm Leong Kah Tian</h1>
+          <h1>I'm Leong Kah Tian</h1>
           <p>
             Final-year Data Science student with experience in machine learning, NLP, 
             and data analysis. Seeking a Data Science internship to apply my analytical 
@@ -27,7 +27,7 @@ function App() {
             supporting data-driven business strategies.
           </p>
           <p className="internship-badge">
-            🗓️  Internship Period: 15 Jun 2026 – 29 Nov 2026
+            🗓️    Internship Period: 15 Jun 2026 – 29 Nov 2026
           </p>
         </div>
         <div className="hero-image">
@@ -208,7 +208,7 @@ function App() {
           </div>
           <div className="card">
             <h3>Mr. Leslie Bateman Terrence</h3>
-            <p className="card-subtitle">Director | Hitz Communication</p>
+            <p className="card-subtitle">Director | Hitz Communication Sdn Bhd</p>
             <p>📱 012-5017063</p>
             <p>📧 lesliebatemanterence86@gmail.com</p>
           </div>
