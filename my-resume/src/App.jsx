@@ -31,8 +31,7 @@ function App() {
           </p>
         </div>
         <div className="hero-image">
-         <img src="/photo_6224294690610593219_y.jpg" alt="Leong Kah Tian" className="avatar" />
-        </div>
+<img src={`${import.meta.env.BASE_URL}profile.jpg`} alt="Leong Kah Tian" className="avatar" />               </div>
       </section>
 
       {/* Contact - moved up */}
