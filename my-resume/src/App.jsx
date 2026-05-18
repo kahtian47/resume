@@ -19,7 +19,7 @@ function App() {
       {/* Hero / About Me */}
       <section id="about" className="hero">
         <div className="hero-content">
-          <h1>I'm Leong Kah Tian</h1>
+          <h1>Leong Kah Tian</h1>
           <p>
             Final-year Data Science student with experience in machine learning, NLP, 
             and data analysis. Seeking a Data Science internship to apply my analytical 
@@ -27,7 +27,7 @@ function App() {
             supporting data-driven business strategies.
           </p>
           <p className="internship-badge">
-            🗓️    Internship Period: 15 Jun 2026 – 29 Nov 2026
+            🗓️  Internship Period: 15 Jun 2026 – 29 Nov 2026
           </p>
         </div>
         <div className="hero-image">
@@ -109,13 +109,14 @@ function App() {
     </div>
 
     <div className="card project-card">
-      <h3>Machine Learning & AI</h3>
+      <h3>Machine Learning & Artificial Intelligence </h3>
       <p>Libraries and techniques for building intelligent systems.</p>
       <div className="tags">
         <span>scikit-learn</span>
         <span>pyplutchik</span>
         <span>Deep Learning</span>
         <span>NLP</span>
+      
       </div>
     </div>
 
@@ -146,15 +147,17 @@ function App() {
 </section>
 
       {/* Projects */}
-      <section id="projects" className="section skills-section">
+      <section id="projects" className="section projects-section">
         <h2 className="section-title"> Projects</h2>
         <div className="card-grid">
           <div className="card project-card">
             <h3>AI Interview Assessment System</h3>
             <p className="card-subtitle">(Final Year Project)</p>
             <p>
-              Built a system using speech-to-text, NLP, and ML models to evaluate 
-              candidate interview responses automatically.
+              <li>Engineered an automated evaluation platform utilizing Whisper large-v2 for accurate speech-to-text transcription.</li>
+              <li>Implemented a multimodal emotion extraction pipeline using BERT and DistilRoBERTa, optimizing accuracy with a weighted fusion strategy (65% Transformer, 35% lexical).</li>
+              <li>Designed an ATS-style Keyword Hit-Rate algorithm to compute candidate suitability scores deterministically.</li>
+              <li>Drafted a commercial rollout proposal targeting Randstad Malaysia, projecting a 70% reduction in screening cycles.</li>
             </p>
             <div className="tags">
               <span>Python</span><span>NLP</span><span>ML</span><span>Speech-to-Text</span>
@@ -164,8 +167,11 @@ function App() {
           <div className="card project-card">
             <h3>Hybrid Recommender System</h3>
             <p>
-              Developed a recommendation engine combining content-based filtering 
-              with SVD collaborative filtering for personalized suggestions.
+              <li>Developed a hybrid recommendation engine combining content-based filtering with SVD (Singular Value Decomposition) collaborative filtering to deliver personalized suggestions.</li>
+              <li>Engineered the content-based component using TF-IDF vectorization and cosine similarity to recommend items based on feature similarity.</li>
+              <li>Implemented SVD-based collaborative filtering to capture latent user preferences from the user-item interaction matrix.</li>
+              <li>Fused both approaches with a weighted scoring strategy, balancing personalization with the ability to handle the cold-start problem.</li>
+              <li>Evaluated model performance using RMSE and MAE metrics, achieving improved recommendation accuracy over single-method baselines.</li>
             </p>
             <div className="tags">
               <span>Python</span><span>scikit-learn</span><span>SVD</span>
@@ -175,8 +181,11 @@ function App() {
           <div className="card project-card">
             <h3>Library Data Warehouse System</h3>
             <p>
-              Designed an operational database and built interactive Power BI 
-              dashboards for library data analysis and reporting.
+              <li>Designed and implemented an operational database (OLTP) schema to manage library transactions including book inventory, member records, and borrowing history.</li>
+              <li>Developed an end-to-end ETL pipeline to extract data from the operational database, transform and clean records, and load them into a structured data warehouse.</li>
+              <li>Built a dimensional data warehouse using star schema design with fact tables for borrowings and dimension tables for books, members, time, and branches.</li>
+              <li>Created interactive Power BI dashboards visualizing key metrics such as borrowing trends, popular genres, member activity, and inventory turnover.</li>
+              <li>Generated business insights and reports to support data-driven decision-making for library operations and resource planning.</li>
             </p>
             <div className="tags">
               <span>SQL</span><span>Power BI</span><span>ETL</span>
@@ -186,8 +195,11 @@ function App() {
           <div className="card project-card">
             <h3>Java Job Management System</h3>
             <p>
-              Implemented custom sorting and search algorithms with job-matching 
-              functionality to demonstrate data structures and algorithms.
+              <li>Developed a console-based job management application in Java applying object-oriented programming principles to manage job postings, applicants, and employer records.</li>
+              <li>Implemented custom sorting algorithms (Bubble Sort, Insertion Sort, Quick Sort) and search algorithms (Linear Search, Binary Search) from scratch to demonstrate algorithmic understanding.</li>
+              <li>Designed a job-matching engine that ranks candidates against job requirements based on skills, qualifications, and experience using weighted scoring.</li>
+              <li>Built core data structures including custom Linked Lists and Arrays for efficient data storage and retrieval without relying on Java's built-in collections.</li>
+              <li>Performed time and space complexity analysis (Big O notation) to compare algorithm performance and justify implementation choices.</li>
             </p>
             <div className="tags">
               <span>Java</span><span>Algorithms</span><span>OOP</span>
@@ -196,9 +208,11 @@ function App() {
         </div>
       </section>
 
+      
+
       {/* Reference */}
       <section id="reference" className="section reference-section">
-        <h2 className="section-title">👥 References</h2>
+        <h2 className="section-title"> References</h2>
         <div className="card-grid">
           <div className="card">
             <h3>Prof. Dr Lim Tong Ming</h3>
